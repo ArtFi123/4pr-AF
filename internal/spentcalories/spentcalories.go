@@ -1,10 +1,12 @@
 package spentcalories
 
 import (
+
 	"fmt"
 	"log"
 	"strconv"
 	"strings"
+
 	"time"
 )
 
@@ -18,6 +20,7 @@ const (
 )
 
 func parseTraining(data string) (int, string, time.Duration, error) {
+
 	info := strings.Split(data, ",")
 	if len(info) != 3 {
 		return 0, "", 0, fmt.Errorf("Должно быть 3 элемента")

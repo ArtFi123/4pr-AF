@@ -1,6 +1,7 @@
 package daysteps
 
 import (
+
 	"fmt"
 	"log"
 	"strconv"
@@ -8,6 +9,7 @@ import (
 	"time"
 
 	"github.com/Yandex-Practicum/tracker/internal/spentcalories"
+
 )
 
 const (
@@ -18,6 +20,7 @@ const (
 )
 
 func parsePackage(data string) (int, time.Duration, error) {
+
 	info := strings.Split(data, ",")
 	if len(info) != 2 {
 		return 0, 0, fmt.Errorf("Должно быть 2 элемента")
